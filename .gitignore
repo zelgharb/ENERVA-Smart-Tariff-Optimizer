@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+.env
+
+# Fichiers générés par l'application
+data/active_billing_data.json
+data/active_tariffs.json
+data/active_settings.json
+data/saved_scenarios.json
+
+# Sauvegardes locales
+data_backup_before_fix/

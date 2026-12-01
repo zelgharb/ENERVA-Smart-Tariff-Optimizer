@@ -1,0 +1,33 @@
+{
+  "changement_option": {
+    "titre": "Changement d'option tarifaire (vers MU)",
+    "niveau_dt3": "C",
+    "description_dt3": "Niveau C — Démarche administrative sans investissement, mais à valider sur factures réelles ONEE.",
+    "statut": "à vérifier",
+    "note_preuve": "Accord formel d'éligibilité ONEE reçu le 12/10/2019",
+    "auteur_validation": "Ingénieur Énergie",
+    "date_validation": "",
+    "hash_donnees": "5f322722d148f0891833de35a71857f7",
+    "remarque_invalidation": "Validation annulée automatiquement suite à une modification des données."
+  },
+  "report_charge": {
+    "titre": "Report de charge de pointe (HP vers HPL / HC)",
+    "niveau_dt3": "B / C",
+    "description_dt3": "Niveau B sur les montants relatifs d'économies, Niveau C sur la faisabilité industrielle (silos, horaires d'expédition).",
+    "statut": "calculé",
+    "note_preuve": "",
+    "auteur_validation": "",
+    "date_validation": "",
+    "hash_donnees": ""
+  },
+  "ajustement_puissance": {
+    "titre": "Ajustement des puissances souscrites",
+    "niveau_dt3": "A (Non retenu)",
+    "description_dt3": "Niveau A — Non retenu lors de l'audit : gisement < 0,1 % de la facture et risque accru de dépassement.",
+    "statut": "calculé",
+    "note_preuve": "",
+    "auteur_validation": "",
+    "date_validation": "",
+    "hash_donnees": ""
+  }
+}
